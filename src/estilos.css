@@ -329,6 +329,31 @@
             text-align: center;
         }
 
+        .qr-section {
+            margin-top: 4rem;
+        }
+
+        .qr-section .section-title,
+        .qr-section .section-subtitle {
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+        }
+
+        .qr-grid {
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 300px));
+        }
+
+        .qr-card-link {
+            display: block;
+        }
+
+        .qr-image {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
         .project-category {
             display: inline-block;
             background: var(--verde-claro);
