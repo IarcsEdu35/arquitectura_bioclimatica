@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arquitectura_Bioclimatica</title>
+    <link rel="stylesheet" href="src/estilos.css">
+</head> 
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header>
+        <div class="header-inner">
+            <div class="logo">
+                <span class="logo-image-crop">
+                    <img class="logo-image" src="imgs/image.png" alt="IARCS · Instituto de Arquitectura y Ciudad Sostenibles">
+                </span>
+            </div>
+            <button class="nav-toggle" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Menú">☰</button>
+            <nav>
+                <a href="#inicio">Inicio</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#proyectos">Pdf´S</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="inicio">
+        <div class="hero-badge">Arquitectura Bioclimática</div>
+        <h1>Diseñamos espacios que respetan y regeneran el planeta</h1>
+        <p>Comparte tus proyectos, recibe retroalimentación de la comunidad y contribuye a un hábitat más sostenible. Un espacio colaborativo impulsado por el Instituto de Arquitectura y Ciudad Sostenibles.</p>
+        <div class="hero-buttons">
+        </div>
+    </section>
+
+    <!-- ========== SOBRE NOSOTROS ========== -->
+    <section id="sobre" class="fade-in">
+        <h2 class="section-title">Sobre el Instituto</h2>
+        <p class="section-subtitle">IARCS · Instituto de Arquitectura y Ciudad Sostenibles</p>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>
+                    El <strong>Instituto de Arquitectura y Ciudad Sostenibles (IARCS)</strong>, anteriormente conocido como <strong>IDeHaS (Instituto para el Desarrollo del Hábitat Sostenible)</strong>, es un espacio dedicado a la investigación, capacitación y diseño de soluciones habitacionales que integran criterios bioclimáticos, eficiencia energética y desarrollo social.
+                </p>
+                <p>
+                    Fundado y dirigido por el arquitecto <strong>Mauricio Ruiz Morales</strong>, doctor en Ciencias de los Ámbitos Antrópicos y ganador de múltiples premios nacionales de arquitectura sostenible, el instituto trabaja en proyectos de vivienda social, equipamiento educativo y planificación urbana sustentable.
+                </p>
+                <div class="about-highlight">
+                    <p>"Cada nuevo proyecto que resolvemos juntos nos enseña algo inesperado. Unirse a nuestra aventura es aprender, diseñar y construir espacios que no solo respetan al planeta, sino que lo regeneran."</p>
+                </div>
+                <p>
+                    Nuestra comunidad reúne a estudiantes, profesionales e investigadores comprometidos con la arquitectura bioclimática y el hábitat sostenible a escala humana.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROYECTOS ========== -->
+    <section id="proyectos" class="fade-in">
+        <h2 class="section-title">Proyectos y portafolio</h2>
+        <p class="section-subtitle">Regístrate en el formulario para consultar los documentos en PDF.</p>
+        <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="footer-links">
+            <a href="https://sites.google.com/view/institutoiarcs/home" target="_blank" rel="noopener">IARCS</a>
+            <a href="https://arqmauricioruiz.wixsite.com/idehas/copia-de-home" target="_blank" rel="noopener">IDeHaS</a>
+            <a href="#inicio">Inicio</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#proyectos">Proyectos</a>
+        </div>
+        <p>© 2026 IARCS · Instituto de Arquitectura y Ciudad Sostenibles</p>
+        <p style="font-size: 0.8rem; margin-top: 0.5rem; opacity: 0.6;">Inspirado en el legado de IDeHaS y el trabajo del Arq. Mauricio Ruiz Morales</p>
+    </footer>
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script src="src/JABA.js"> </script>
+</body>
+</html>

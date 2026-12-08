@@ -1,0 +1,2 @@
+PDF'S filter=lfs diff=lfs merge=lfs -text
+*.PDF'S filter=lfs diff=lfs merge=lfs -text
